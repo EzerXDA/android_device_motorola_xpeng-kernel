@@ -1,0 +1,5 @@
+# Prebuilt, no source.
+# Image: 6.6.144-moto-g1fd7c567bfc1
+# kernel-headers/ must come from the source (make ARCH=arm64 headers_install)
+# or from another prebuilt with the same base version.
+# System.map/Module.symvers left empty, same as marble.
