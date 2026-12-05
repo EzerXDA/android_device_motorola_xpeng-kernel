@@ -1,0 +1,9 @@
+diff --git a/hal/Android.bp b/hal/Android.bp
+--- a/hal/Android.bp
++++ b/hal/Android.bp
+@@ -113,4 +113,5 @@ target_board_platform_cc_library_shared {
+     header_libs: [
+         "libhardware_headers",
++        "audio_kernel_headers",
+         "qti_kernel_headers",
+     ],
