@@ -1,0 +1,29 @@
+diff --git a/Android.bp b/Android.bp
+--- a/Android.bp
++++ b/Android.bp
+@@ -13,9 +13,10 @@ cc_library_headers {
+     defaults: ["generated_kernel_header_defaults"],
+ }
+ 
+-cc_library_headers {
++kernel_headers {
+     name: "qti_display_kernel_headers",
+-    defaults: ["generated_kernel_header_defaults"],
++    vendor_available: true,
++    recovery_available: true,
+ }
+ 
+ cc_library_headers {
+@@ -23,9 +24,10 @@ cc_library_headers {
+     defaults: ["generated_kernel_header_defaults"],
+ }
+ 
+-cc_library_headers {
++kernel_headers {
+     name: "qti_kernel_headers",
+-    defaults: ["generated_kernel_header_defaults"],
++    vendor_available: true,
++    recovery_available: true,
+ }
+ 
+ cc_library_headers {
