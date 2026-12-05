@@ -1,0 +1,13 @@
+diff --git a/Android.bp b/Android.bp
+--- a/Android.bp
++++ b/Android.bp
+@@ -6,5 +6,8 @@
+ cc_library_headers {
+     name: "audio_kernel_headers",
+-    defaults: ["generated_kernel_header_defaults"],
++    header_libs: ["xpeng_sm6475_audio_uapi"],
++    export_header_lib_headers: ["xpeng_sm6475_audio_uapi"],
++    vendor_available: true,
++    recovery_available: true,
+ }
+ 

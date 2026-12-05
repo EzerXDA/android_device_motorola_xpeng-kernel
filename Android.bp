@@ -1,0 +1,10 @@
+cc_library_headers {
+    name: "xpeng_sm6475_audio_uapi",
+    export_system_include_dirs: [
+        "sm6475-module-uapi/audio-headers",
+        "sm6475-module-uapi/audio-headers/audio",
+    ],
+    vendor_available: true,
+    recovery_available: true,
+    visibility: ["//hardware/qcom-caf/common:__pkg__"],
+}
