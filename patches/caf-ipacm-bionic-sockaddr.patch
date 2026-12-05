@@ -1,0 +1,11 @@
+diff --git a/ipacm/inc/IPACM_Netlink.h b/ipacm/inc/IPACM_Netlink.h
+--- a/ipacm/inc/IPACM_Netlink.h
++++ b/ipacm/inc/IPACM_Netlink.h
+@@ -53,5 +53,7 @@ extern "C"
+ #include <sys/socket.h>
+ #include <linux/socket.h>
++#ifndef __BIONIC__
+ #define sockaddr_storage __kernel_sockaddr_storage
++#endif
+ #include <linux/if.h>
+ #include <linux/if_addr.h>
