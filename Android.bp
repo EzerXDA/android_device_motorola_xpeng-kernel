@@ -1,3 +1,19 @@
+kernel_headers {
+    name: "qti_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+}
+
+cc_library_headers {
+    name: "audio_kernel_headers",
+    export_system_include_dirs: [
+        "sm6475-module-uapi/audio-headers",
+        "sm6475-module-uapi/audio-headers/audio",
+    ],
+    vendor_available: true,
+    recovery_available: true,
+}
+
 cc_library_headers {
     name: "xpeng_sm6475_audio_uapi",
     export_system_include_dirs: [
