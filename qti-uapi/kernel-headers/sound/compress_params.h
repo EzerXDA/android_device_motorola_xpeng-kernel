@@ -414,4 +414,41 @@ struct snd_codec {
 	__u32 reserved[3];
 } __attribute__((packed, aligned(4)));
 
+#ifndef XPENG_QCOM_COMPRESS_PARAMS_H
+#define XPENG_QCOM_COMPRESS_PARAMS_H
+
+/* Qualcomm compressed audio extensions for the SM8350 HAL. */
+#ifndef COMPRESSED_TIMESTAMP_FLAG
+#define COMPRESSED_TIMESTAMP_FLAG 0x0001
+#endif
+#ifndef SND_AUDIOCODEC_MP2
+#define SND_AUDIOCODEC_MP2                   ((__u32) 0x00001006)
+#endif
+#ifndef SND_AUDIOCODEC_AC3
+#define SND_AUDIOCODEC_AC3                   ((__u32) 0x00001008)
+#endif
+#ifndef SND_AUDIOCODEC_EAC3
+#define SND_AUDIOCODEC_EAC3                  ((__u32) 0x0000100B)
+#endif
+#ifndef SND_AUDIOCODEC_DTS
+#define SND_AUDIOCODEC_DTS                   ((__u32) 0x0000100A)
+#endif
+
+/** struct snd_codec_metadata
+ * @length: Length of the encoded buffer.
+ * @offset: Offset from the buffer address to the first byte of the first
+ *		encoded frame. All encoded frames are consecutive starting
+ *		from this offset.
+ * @timestamp: Session time in microseconds of the first sample in the buffer.
+ * @reserved: Reserved for future use.
+ */
+struct snd_codec_metadata {
+	__u32 length;
+	__u32 offset;
+	__u64 timestamp;
+	__u32 reserved[4];
+};
+
+#endif
+
 #endif
